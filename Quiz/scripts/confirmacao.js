@@ -1,4 +1,3 @@
-// Enunciados originais para exibição no resumo
 const questionTexts = [
     "Quando você precisa tomar uma decisão importante, o que faz?",
     "Como seus amigos descreveriam você?",
@@ -9,12 +8,10 @@ const questionTexts = [
 
 const summaryList = document.getElementById("summary-list");
 
-// Varre as chaves de t1 a t5 salvas no localStorage
 for (let i = 1; i <= 5; i++) {
     const questionText = questionTexts[i - 1];
     const answerText = localStorage.getItem('t' + i) || "Nenhuma alternativa selecionada";
 
-    // Cria a estrutura visual da pergunta e resposta correspondente
     const itemDiv = document.createElement("div");
     itemDiv.classList.add("summary-item");
 

@@ -22,7 +22,6 @@ const charactersInfo = {
     }
 };
 
-// Resgata os votos armazenados no localStorage
 let scores = { naruto: 0, sasuke: 0, sakura: 0 };
 for (let i = 1; i <= 5; i++) {
     let answer = localStorage.getItem('p' + i);
@@ -31,7 +30,6 @@ for (let i = 1; i <= 5; i++) {
     }
 }
 
-// Calcula quem teve a maior pontuação
 let winner = "naruto";
 let maxScore = -1;
 for (const char in scores) {
@@ -41,7 +39,6 @@ for (const char in scores) {
     }
 }
 
-// Alimenta os elementos da tela final com o personagem correto
 const info = charactersInfo[winner];
 document.getElementById("result-prefix").innerText = info.prefix;
 
@@ -51,3 +48,4 @@ nameSpan.className = info.colorClass;
 
 document.getElementById("result-desc").innerText = info.desc;
 document.getElementById("result-image").src = info.image;
+
