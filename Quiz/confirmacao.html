@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Naruto - Confirmação</title>
+    <link rel="stylesheet" href="styles/confirmacao.css">
+    <link rel="stylesheet" href="styles/header.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <div class="line"></div>
+                <div class="logo">
+                    <img src="images/logo.png" alt="">
+                </div>
+            <div class="line"></div>
+        </header>
+        
+        <div class="progress-bar">
+            <div class="step active">1</div><div class="progress-line active"></div>
+            <div class="step active">2</div><div class="progress-line active"></div>
+            <div class="step active">3</div><div class="progress-line active"></div>
+            <div class="step active">4</div><div class="progress-line active"></div>
+            <div class="step active">5</div>
+        </div>
+
+        <div class="card">
+            <div class="confirm-content">
+                <h1 class="confirm-title">Confirme suas respostas</h1>
+                <div class="divider"></div>
+                
+                <div class="summary-list" id="summary-list"></div>
+            </div>
+        </div>
+
+        <div class="footer-buttons">
+            <button class="nav-btn btn-voltar" onclick="window.location.href='questao5.html'">Voltar</button>
+            <button class="nav-btn btn-proxima" onclick="window.location.href='resultado.html'">Confirmar</button>
+        </div>
+    </div>
+    <script src="scripts/confirmacao.js"></script>
+</body>
+</html>

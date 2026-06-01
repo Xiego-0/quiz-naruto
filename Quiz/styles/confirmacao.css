@@ -1,0 +1,185 @@
+/* Variáveis de Cores e Temas */
+:root {
+    --bg-body: #242424;
+    --card-bg: #383838;
+    --orange-brand: #ff7b00;
+    --text-main: #ffffff;
+    --text-dark: #222222;
+    --line-color: rgba(255, 255, 255, 0.3);
+    --btn-gray: #666666;
+    --progress-gray: #e0e0e0;
+    --option-bg: #505050; 
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-body);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--text-main);
+}
+
+.quiz-container {
+    width: 100%;
+    max-width: 1050px; /* Mesma largura máxima das questões */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+.progress-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.step {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    z-index: 2;
+    background-color: var(--orange-brand);
+    color: var(--text-main);
+}
+
+.progress-line {
+    height: 3px;
+    width: 65px;
+    background-color: var(--orange-brand);
+    z-index: 1;
+    margin: 0 -2px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 22px;
+    height: 580px; /* Altura acompanhando as questões */
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+    display: flex;
+    width: 100%;
+}
+
+.confirm-content {
+    width: 100%;
+    padding: 45px 65px; /* Mais espaço interno */
+    display: flex;
+    flex-direction: column;
+}
+
+.confirm-title {
+    font-size: 32px; /* Fonte maior */
+    font-weight: 600;
+}
+
+.divider {
+    height: 1px;
+    background-color: var(--line-color);
+    width: 100%;
+    margin: 20px 0;
+}
+
+/* Área de rolagem para as respostas */
+.summary-list {
+    flex-grow: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px; /* Mais espaço entre as revisões */
+    padding-right: 15px;
+}
+
+.summary-list::-webkit-scrollbar {
+    width: 8px; /* Scrollbar um pouco mais larga */
+}
+.summary-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+}
+.summary-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+.summary-list::-webkit-scrollbar-thumb:hover {
+    background: var(--orange-brand);
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.summary-question {
+    font-size: 16px; /* Fonte levemente maior */
+    font-weight: 600;
+    color: #b3b3b3;
+}
+
+.summary-answer {
+    background-color: var(--option-bg);
+    padding: 14px 20px; /* Caixa de resposta maior */
+    border-radius: 8px;
+    font-size: 16px;
+    border-left: 4px solid var(--orange-brand);
+}
+
+/* Rodapé */
+.footer-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5px;
+    margin-top: 15px;
+}
+
+.nav-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 18px 55px;
+    color: var(--text-main);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.2s;
+    min-width: 160px;
+}
+
+.nav-btn:hover {
+    filter: brightness(1.1);
+}
+
+.btn-voltar {
+    background-color: var(--btn-gray);
+}
+
+.btn-proxima {
+    background-color: var(--orange-brand);
+}
+
+/* Responsividade adaptada ao novo tamanho */
+@media (max-width: 768px) {
+    .confirm-content {
+        padding: 40px 30px;
+    }
+    .confirm-title {
+        font-size: 26px;
+        text-align: center;
+    }
+}

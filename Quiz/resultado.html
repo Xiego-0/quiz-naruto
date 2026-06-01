@@ -1,0 +1,40 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Naruto - Resultado</title>
+    <link rel="stylesheet" href="styles/resultado.css">
+    <link rel="stylesheet" href="styles/header.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <div class="line"></div>
+                <div class="logo">
+                    <img src="images/logo.png" alt="">
+                </div>
+            <div class="line"></div>
+        </header>
+        <div class="progress-bar">
+            <div class="step active">1</div><div class="progress-line active"></div>
+            <div class="step active">2</div><div class="progress-line active"></div>
+            <div class="step active">3</div><div class="progress-line active"></div>
+            <div class="step active">4</div><div class="progress-line active"></div>
+            <div class="step active">5</div>
+        </div>
+        <div class="card">
+            <div class="result-content">
+                <h1 class="result-title">Você seria <span id="result-prefix">o</span> <span id="result-name">...</span></h1>
+                <p class="result-desc" id="result-desc"></p>
+            </div>
+            <div class="result-image-wrapper">
+                <img src="" id="result-image">
+            </div>
+        </div>
+        <div class="footer-buttons center">
+            <button class="nav-btn btn-proxima" onclick="window.location.href='index.html'">Recomeçar</button>
+        </div>
+    </div>
+    <script src="scripts/script.js"></script>
+</body>
+</html>

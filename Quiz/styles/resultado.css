@@ -1,0 +1,172 @@
+/* Variáveis Base e Cores dos Personagens */
+:root {
+    --bg-body: #242424;
+    --card-bg: #383838;
+    --orange-brand: #ff7b00;
+    --text-main: #ffffff;
+    --line-color: rgba(255, 255, 255, 0.3);
+    --btn-gray: #666666;
+    --progress-gray: #e0e0e0;
+    
+    --sasuke-color: #a275e3;
+    --sakura-color: #ff52d9;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-body);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--text-main);
+}
+
+.quiz-container {
+    width: 100%;
+    max-width: 1050px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.progress-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.step {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    z-index: 2;
+    background-color: var(--orange-brand);
+    color: var(--text-main);
+}
+
+.progress-line {
+    height: 3px;
+    width: 65px;
+    background-color: var(--orange-brand); 
+    z-index: 1;
+    margin: 0 -2px;
+}
+
+/* --- Cartão Principal do Resultado --- */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 22px;
+    position: relative;
+    height: 580px; /* Igual às outras telas */
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+    display: flex;
+}
+
+/* --- Layout do Texto do Resultado (Lado Esquerdo) --- */
+.result-content {
+    width: 65%;
+    padding: 65px; /* Mais espaço pra respirar */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.result-title {
+    font-size: 40px; /* Título bem grande e imponente */
+    margin-bottom: 20%;
+    font-weight: 700;
+}
+
+.result-desc {
+    font-size: 20px; /* Fonte mais confortável de ler */
+    color: #d4d4d4;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Cores Dinâmicas */
+.color-naruto { color: var(--orange-brand); }
+.color-sasuke { color: var(--sasuke-color); }
+.color-sakura { color: var(--sakura-color); }
+
+/* --- Layout da Imagem Vencedora (Lado Direito) --- */
+.result-image-wrapper {
+    width: 35%;
+    height: 100%;
+}
+
+.result-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* --- Botão Centralizado do Rodapé --- */
+.footer-buttons {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    padding: 0 5px; 
+    margin-top: 15px;
+}
+
+.nav-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 18px 55px;
+    color: var(--text-main);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: var(--orange-brand);
+    transition: filter 0.2s;
+    min-width: 160px;
+}
+
+.nav-btn:hover {
+    filter: brightness(1.1);
+}
+
+/* --- Responsividade da Tela de Resultado adaptada para 768px --- */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        height: auto; 
+    }
+
+    .result-content {
+        width: 100%;
+        padding: 50px 30px 40px 30px; 
+        align-items: center;
+        text-align: center;
+    }
+
+    .result-title {
+        font-size: 34px; 
+        margin-bottom: 20px;
+    }
+
+    .result-desc {
+        font-size: 16px; 
+    }
+
+    .result-image-wrapper {
+        display: none;
+    }
+}

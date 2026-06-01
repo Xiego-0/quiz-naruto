@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Naruto - Pergunta 1</title>
+    <link rel="stylesheet" href="styles/questions.css">
+    <link rel="stylesheet" href="styles/header.css">
+</head>
+<body data-step="1" data-next="questao2.html" data-prev="index.html">
+    <div class="quiz-container">
+            <header>
+                <div class="line"></div>
+                <div class="logo">
+                    <img src="images/logo.png" alt="">
+                </div>
+            </header>
+        <div class="progress-bar">
+            <div class="step active">1</div><div class="progress-line"></div>
+            <div class="step inactive">2</div><div class="progress-line"></div>
+            <div class="step inactive">3</div><div class="progress-line"></div>
+            <div class="step inactive">4</div><div class="progress-line"></div>
+            <div class="step inactive">5</div>
+        </div>
+        <div class="card">
+            <div class="images-layer">
+                <div class="img-col col-sasuke"><img src="images/sasuke.jpg"></div>
+                <div class="img-col col-naruto"><img src="images/naruto.jpg"></div>
+                <div class="img-col col-sakura"><img src="images/sakura.jpg"></div>
+            </div>
+            <div class="content-layer">
+                <div class="question-box">
+                    <div class="divider"></div>
+                    <h1 class="question-text">Quando você precisa tomar uma decisão importante, o que faz?</h1>
+                    <div class="divider"></div>
+                </div>
+                <div class="options-container">
+                    <button class="option-btn" onclick="selectOption(this, 'naruto')">A) Sigo meu coração e ajo sem medo</button>
+                    <button class="option-btn" onclick="selectOption(this, 'sasuke')">B) Analiso todas as possibilidades antes de agir</button>
+                    <button class="option-btn" onclick="selectOption(this, 'sakura')">C) Converso com pessoas próximas antes de decidir</button>
+                    <button class="option-btn" onclick="selectOption(this, 'sakura')">D) Tento equilibrar emoção e razão</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-buttons">
+            <button class="nav-btn btn-voltar" onclick="window.location.href='index.html'">Voltar</button>
+            <button class="nav-btn btn-proxima" id="btn-proxima" onclick="navigate()" disabled>Proxima</button>
+        </div>
+    </div>
+    <script src="scripts/script.js"></script>
+</body>
+</html>

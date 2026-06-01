@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    /* Cores principais */
+    --bg-body: #282828;
+    --text-color: #ffffff;
+    --primary-color: #FF7700;
+    --shadow-color: #000000;
+    
+    /* Cores dos personagens */
+    --sakura-color: #EE00FF;
+    --sasuke-color: #915FA9;
+
+    /* Tipografia */
+    --font-main: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--bg-body);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.title {
+    text-align: center;
+    color: var(--text-color);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+}
+
+.title h3 {
+    font-size: clamp(1rem, 1vw + 0.5rem, 1.5rem);
+    font-weight: bold;
+}
+
+.title h1 {
+    font-size: 5em;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-top: -20px;
+}
+
+p {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    font-size: 18px;
+}
+
+.subtitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 70%;
+    margin: 20px 0;
+}
+
+.subtitle .line {
+    flex: 1;
+    height: 1px;
+    background-color: var(--text-color);
+}
+
+.subtitle p {
+    font-size: 14px;
+    color: var(--text-color);
+    width: 40%;
+    text-align: center;
+}
+
+.text {
+    width: 40%;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.naruto {
+    color: var(--primary-color);
+}
+
+.sakura {
+    color: var(--sakura-color);
+}
+
+.sasuke {
+    color: var(--sasuke-color);
+}
+
+button {
+    padding: 20px 40px;
+    font-size: 16px;
+    font-family: var(--font-main);
+    color: var(--text-color);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0px 0px 15px var(--shadow-color);
+    transition: transform 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 10px var(--primary-color);
+}

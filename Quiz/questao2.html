@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Naruto - Pergunta 2</title>
+    <link rel="stylesheet" href="styles/questions.css">
+    <link rel="stylesheet" href="styles/header.css">
+</head>
+<body data-step="2" data-next="questao3.html">
+    <div class="quiz-container">
+        <header>
+            <div class="line"></div>
+                <div class="logo">
+                    <img src="images/logo.png" alt="">
+                </div>
+            <div class="line"></div>
+        </header>
+        <div class="progress-bar">
+            <div class="step active">1</div><div class="progress-line active"></div>
+            <div class="step active">2</div><div class="progress-line"></div>
+            <div class="step inactive">3</div><div class="progress-line"></div>
+            <div class="step inactive">4</div><div class="progress-line"></div>
+            <div class="step inactive">5</div>
+        </div>
+        <div class="card">
+            <div class="images-layer">
+                <div class="img-col col-sasuke"><img src="images/sasuke.jpg"></div>
+                <div class="img-col col-naruto"><img src="images/naruto.jpg"></div>
+                <div class="img-col col-sakura"><img src="images/sakura.jpg"></div>
+            </div>
+            <div class="content-layer">
+                <div class="question-box">
+                    <div class="divider"></div>
+                    <h1 class="question-text">Como seus amigos descreveriam você?</h1>
+                    <div class="divider"></div>
+                </div>
+                <div class="options-container">
+                    <button class="option-btn" onclick="selectOption(this, 'naruto')">A) Determinado e energético.</button>
+                    <button class="option-btn" onclick="selectOption(this, 'sasuke')">B) Frio, inteligente e estratégico.</button>
+                    <button class="option-btn" onclick="selectOption(this, 'sakura')">C) Cuidadoso e confiável.</button>
+                    <button class="option-btn" onclick="selectOption(this, 'sasuke')">D) Competitivo e focado.</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-buttons">
+            <button class="nav-btn btn-voltar" onclick="window.location.href='questao1.html'">Voltar</button>
+            <button class="nav-btn btn-proxima" id="btn-proxima" onclick="navigate()" disabled>Proxima</button>
+        </div>
+    </div>
+    <script src="scripts/script.js"></script>
+</body>
+</html>

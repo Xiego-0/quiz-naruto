@@ -1,0 +1,28 @@
+header{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+header .line{
+    position: absolute;
+    width: 85%;
+    height: 1px;
+    background-color: #d6d6d6;
+}
+
+header .logo{
+    position: relative;
+    z-index: 2;
+    background-color: var(--bg-body);
+    padding: 0 20px;
+}
+
+header .logo img{
+    width: 50px;
+}
+
